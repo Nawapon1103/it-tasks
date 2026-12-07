@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07 08:09",
+ "updatedAt": "2026-12-07 09:09",
  "tasks": [
   {
    "ID": "TMVAL8ATA4T7",
@@ -1763,6 +1763,48 @@
    "Note": "",
    "CreatedAt": "2026-12-04 08:38",
    "UpdatedAt": "2026-12-04 08:38",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXCLQDDTQ6R",
+   "Date": "2026-12-07",
+   "Title": "แก้ what happening ใน tv",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-07 08:38",
+   "UpdatedAt": "2026-12-07 08:38",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXCLQMBB3ZZ",
+   "Date": "2026-12-07",
+   "Title": "ทำสรุป tv cable",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-07 08:38",
+   "UpdatedAt": "2026-12-07 08:39",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXCLR2N7NXZ",
+   "Date": "2026-12-07",
+   "Title": "ทำสรุป interface tv",
+   "Category": "CCTV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-07 08:39",
+   "UpdatedAt": "2026-12-07 08:39",
    "CompletedAt": ""
   }
  ]
