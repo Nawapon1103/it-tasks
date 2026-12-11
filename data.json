@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08 22:09",
+ "updatedAt": "2026-12-11 07:12",
  "tasks": [
   {
    "ID": "TMVAL8ATA4T7",
@@ -624,12 +624,12 @@
    "Category": "NETWORK",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-10-30",
    "Note": "",
    "CreatedAt": "2026-10-28 16:52",
-   "UpdatedAt": "2026-11-10 08:23",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMVRXRU0L257",
@@ -904,12 +904,12 @@
    "Category": "IT",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-11-11",
    "Note": "แก้ no of tv  ให้ไม่มีอักขระ",
    "CreatedAt": "2026-11-10 09:35",
-   "UpdatedAt": "2026-11-10 09:35",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMWBXFV7KR6S",
@@ -1268,12 +1268,12 @@
    "Category": "IT",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-11-18",
    "Note": "",
    "CreatedAt": "2026-11-19 07:59",
-   "UpdatedAt": "2026-11-19 07:59",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMWMUF0V78QS",
@@ -1338,12 +1338,12 @@
    "Category": "TV",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-11-19 08:03",
-   "UpdatedAt": "2026-11-19 08:03",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMWMUKXAP71G",
@@ -1520,12 +1520,12 @@
    "Category": "NETWORK",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-11-27",
    "Note": "",
    "CreatedAt": "2026-11-24 18:06",
-   "UpdatedAt": "2026-11-24 18:06",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMWVFSJPQROI",
@@ -1618,12 +1618,12 @@
    "Category": "IT",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-11-30 08:41",
-   "UpdatedAt": "2026-11-30 08:41",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX2LQZ3CXDS",
@@ -1632,12 +1632,12 @@
    "Category": "IT",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-11-30",
    "Note": "",
    "CreatedAt": "2026-11-30 08:41",
-   "UpdatedAt": "2026-11-30 08:41",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX2MNFKDL1C",
@@ -1646,12 +1646,12 @@
    "Category": "NETWORK",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "On Process",
+   "Status": "Done",
    "Deadline": "2026-12-01",
    "Note": "",
    "CreatedAt": "2026-11-30 09:06",
-   "UpdatedAt": "2026-11-30 09:06",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX4JE2LE2FE",
@@ -1660,12 +1660,12 @@
    "Category": "NETWORK",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "Pending",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-12-01 17:11",
-   "UpdatedAt": "2026-12-01 17:11",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX4JFDPRTDQ",
@@ -1674,12 +1674,12 @@
    "Category": "NETWORK",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "Pending",
+   "Status": "Done",
    "Deadline": "2026-12-01",
    "Note": "",
    "CreatedAt": "2026-12-01 17:12",
-   "UpdatedAt": "2026-12-01 17:12",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX8ALM3FV6K",
@@ -1730,12 +1730,12 @@
    "Category": "อื่นๆ",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "Pending",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-12-04 08:17",
-   "UpdatedAt": "2026-12-04 08:17",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMX8BDDK8VYT",
@@ -1786,12 +1786,12 @@
    "Category": "TV",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "Pending",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-12-07 08:38",
-   "UpdatedAt": "2026-12-07 08:39",
-   "CompletedAt": ""
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
   },
   {
    "ID": "TMXCLR2N7NXZ",
@@ -1800,12 +1800,166 @@
    "Category": "CCTV",
    "Owner": "IT",
    "Priority": "Normal",
-   "Status": "Pending",
+   "Status": "Done",
    "Deadline": "",
    "Note": "",
    "CreatedAt": "2026-12-07 08:39",
-   "UpdatedAt": "2026-12-07 08:39",
+   "UpdatedAt": "2026-12-10 08:04",
+   "CompletedAt": "2026-12-10 08:04"
+  },
+  {
+   "ID": "TMXFFMYY6UGO",
+   "Date": "2026-12-09",
+   "Title": "ทำระบบinterface TVLG",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "On Process",
+   "Deadline": "2026-12-16",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:11",
+   "UpdatedAt": "2026-12-09 08:11",
    "CompletedAt": ""
+  },
+  {
+   "ID": "TMXFFNDN37NG",
+   "Date": "2026-12-09",
+   "Title": "แก้คอม GM outlook",
+   "Category": "COMPUTER",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:11",
+   "UpdatedAt": "2026-12-09 08:11",
+   "CompletedAt": "2026-12-09 08:11"
+  },
+  {
+   "ID": "TMXFFNXW66RV",
+   "Date": "2026-12-09",
+   "Title": "สรุปงาน TV CABLE",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "On Process",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:12",
+   "UpdatedAt": "2026-12-09 08:12",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXFFOB2EMPG",
+   "Date": "2026-12-09",
+   "Title": "สรุปงาน interface tv",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "On Process",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:12",
+   "UpdatedAt": "2026-12-09 08:12",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXFFP0YMGBJ",
+   "Date": "2026-12-09",
+   "Title": "แก้โปรโมชั่น TV CH",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:13",
+   "UpdatedAt": "2026-12-09 08:13",
+   "CompletedAt": "2026-12-09 08:13"
+  },
+  {
+   "ID": "TMXFFPJEDBB2",
+   "Date": "2026-12-09",
+   "Title": "Printer SPA",
+   "Category": "COMPUTER",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "On Process",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-09 08:13",
+   "UpdatedAt": "2026-12-09 08:13",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXGURXH13WC",
+   "Date": "2026-12-10",
+   "Title": "inspect legacy",
+   "Category": "อื่นๆ",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-10 08:02",
+   "UpdatedAt": "2026-12-10 08:02",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXGV12JNMRG",
+   "Date": "2026-12-10",
+   "Title": "ย้ายทีวี 607 จาก 505",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-09",
+   "Note": "",
+   "CreatedAt": "2026-12-10 08:10",
+   "UpdatedAt": "2026-12-10 08:10",
+   "CompletedAt": "2026-12-10 08:10"
+  },
+  {
+   "ID": "TMXGV1CTR7ZH",
+   "Date": "2026-12-10",
+   "Title": "ติดทีวี LG 505",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-10",
+   "Note": "",
+   "CreatedAt": "2026-12-10 08:10",
+   "UpdatedAt": "2026-12-10 08:10",
+   "CompletedAt": "2026-12-10 08:10"
+  },
+  {
+   "ID": "TMXGWBFULNZT",
+   "Date": "2026-12-10",
+   "Title": "เข้าร่วมประชุม ACTF",
+   "Category": "อื่นๆ",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-09",
+   "Note": "",
+   "CreatedAt": "2026-12-10 08:46",
+   "UpdatedAt": "2026-12-10 08:46",
+   "CompletedAt": "2026-12-10 08:46"
+  },
+  {
+   "ID": "TMXGWC6Z6583",
+   "Date": "2026-12-10",
+   "Title": "ส่ง Email แจ้งเตือน keycard",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-10 08:46",
+   "UpdatedAt": "2026-12-10 08:46",
+   "CompletedAt": "2026-12-10 08:46"
   }
  ]
 }
