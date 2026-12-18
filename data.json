@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 08:10",
+ "updatedAt": "2026-12-18 09:10",
  "tasks": [
   {
    "ID": "TMVAL8ATA4T7",
@@ -2015,6 +2015,90 @@
    "Note": "",
    "CreatedAt": "2026-12-16 14:51",
    "UpdatedAt": "2026-12-16 14:51",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXSALURGVOA",
+   "Date": "2026-12-18",
+   "Title": "print vourche 360 ชิ้น 50บาท",
+   "Category": "อื่นๆ",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-17",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:11",
+   "UpdatedAt": "2026-12-18 08:11",
+   "CompletedAt": "2026-12-18 08:11"
+  },
+  {
+   "ID": "TMXSAMI0ZOCY",
+   "Date": "2026-12-18",
+   "Title": "open port tv interfaceport4200",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-17",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:12",
+   "UpdatedAt": "2026-12-18 08:12",
+   "CompletedAt": "2026-12-18 08:12"
+  },
+  {
+   "ID": "TMXSAR2Y4ZDL",
+   "Date": "2026-12-18",
+   "Title": "สรุปทีวีที่ขาย",
+   "Category": "TV",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Done",
+   "Deadline": "2026-12-17",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:15",
+   "UpdatedAt": "2026-12-18 08:15",
+   "CompletedAt": "2026-12-18 08:15"
+  },
+  {
+   "ID": "TMXSARK0UKS2",
+   "Date": "2026-12-18",
+   "Title": "ยกเลิกสัญญาเจริญเคเบิล",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "2026-12-18",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:16",
+   "UpdatedAt": "2026-12-18 08:16",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXSASIZR04D",
+   "Date": "2026-12-18",
+   "Title": "ส่ง rcu hafele ไปซ่อม",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:16",
+   "UpdatedAt": "2026-12-18 08:16",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMXSAT0D8MQT",
+   "Date": "2026-12-18",
+   "Title": "จัดห้องประชุม",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "On Process",
+   "Deadline": "2026-12-18",
+   "Note": "",
+   "CreatedAt": "2026-12-18 08:17",
+   "UpdatedAt": "2026-12-18 08:17",
    "CompletedAt": ""
   }
  ]
