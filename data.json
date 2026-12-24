@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 08:11",
+ "updatedAt": "2026-12-24 09:10",
  "tasks": [
   {
    "ID": "TMVAL8ATA4T7",
@@ -2113,6 +2113,62 @@
    "Note": "",
    "CreatedAt": "2026-12-21 11:54",
    "UpdatedAt": "2026-12-21 11:54",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMY0W7D7GLVP",
+   "Date": "2026-12-24",
+   "Title": "เตรียมห้องประชุม 2 ห้อง",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "2026-12-23",
+   "Note": "",
+   "CreatedAt": "2026-12-24 08:38",
+   "UpdatedAt": "2026-12-24 08:38",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMY0W7LHFMJ7",
+   "Date": "2026-12-24",
+   "Title": "ซ่อมจอ medi",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "2026-12-22",
+   "Note": "",
+   "CreatedAt": "2026-12-24 08:38",
+   "UpdatedAt": "2026-12-24 08:38",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMY0W7W6WSDN",
+   "Date": "2026-12-24",
+   "Title": "เตรียมงานคริสมาส",
+   "Category": "อื่นๆ",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "2026-12-23",
+   "Note": "",
+   "CreatedAt": "2026-12-24 08:38",
+   "UpdatedAt": "2026-12-24 08:38",
+   "CompletedAt": ""
+  },
+  {
+   "ID": "TMY0WAKKD2GK",
+   "Date": "2026-12-24",
+   "Title": "แก้ UI หน้า wifi",
+   "Category": "IT",
+   "Owner": "IT",
+   "Priority": "Normal",
+   "Status": "Pending",
+   "Deadline": "",
+   "Note": "",
+   "CreatedAt": "2026-12-24 08:40",
+   "UpdatedAt": "2026-12-24 08:40",
    "CompletedAt": ""
   }
  ]
